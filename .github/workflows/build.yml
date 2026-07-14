@@ -21,7 +21,7 @@ jobs:
       - name: Build & Push PHP 83 Image
         uses: docker/build-push-action@v5
         with:
-          context: ./php83
+          context: ./php/83
           push: true
           tags: |
             mdaamroni/php83:latest
